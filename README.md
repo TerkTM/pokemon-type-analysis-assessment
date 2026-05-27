@@ -8,8 +8,8 @@ A .NET 10 console application that determines a Pokémon's type strengths and we
 
 ## Getting Started
 
-1. Clone the repository: `git clone https://github.com/TerkTM/stuller-backend.git`
-2. Navigate to the project folder: `cd stuller-backend`
+1. Clone the repository: `git clone https://github.com/TerkTM/pokemon-type-analysis-assessment.git`
+2. Navigate to the project folder: `cd pokemon-type-analysis-assessment`
 3. Run the app: `dotnet run --project StullerBackend`
 
 ## Using The Console App
